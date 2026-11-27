@@ -3,15 +3,11 @@
   "rewrites": [
     {
       "source": "/profile",
-      "destination": "/api/index"
+      "destination": "/api/profile"
     },
     {
       "source": "/move",
-      "destination": "/api/index"
-    },
-    {
-      "source": "/api/(.*)",
-      "destination": "/api/index"
+      "destination": "/api/move"
     }
   ]
 }
